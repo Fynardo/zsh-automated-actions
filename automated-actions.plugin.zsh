@@ -1,7 +1,8 @@
-# automated-actions zsh plugin
+# automated-actions oh-my-zsh plugin
 # Aliases for the automated-actions CLI
-# Install: source this file from your .zshrc
-# Usage: source ~/.zsh/plugins/automated-actions/automated-actions.plugin.zsh
+#
+# Install: clone this repo into ~/.oh-my-zsh/custom/plugins/automated-actions
+# then add 'automated-actions' to your plugins=() list in ~/.zshrc
 
 # Base
 alias aa='automated-actions'
